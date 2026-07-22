@@ -2,6 +2,12 @@
 
 A tiny Zen Browser mod that hides the "Copy URL" button from the URL bar.
 
+## Why?
+
+The button is largely redundant. Zen already has hotkeys for
+copy URL and Markdown-formatted copying. Beyond that, it adds
+clutter to the URL bar and increases the chance of misclicks.
+
 ![Preview](./preview.png)
 
 ## Installation
